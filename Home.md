@@ -6,4 +6,5 @@ This will guide you on how to revive a bricked EMMC Galaxy S3 (for now only i930
 
 **Caution: You will lose your EFS partition, but there's not much to do about it.**
 
+_This project is experimental in its nature and I take absolutely no responsiblity for anything that might happen to your device._
 
