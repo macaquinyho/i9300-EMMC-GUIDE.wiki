@@ -20,7 +20,7 @@ Now we have to enter download mode:
 
 `exploit/sboot_exploit.py --shellcode shellcode/write_fw.bin -e 0xf7bugfree.bin` 
 
-**If above fails then used brick type 3**
+**If above fails then use brick type 3**
 
 4. **Insert the SD CARD** and boot again to download mode and connect the usb cable. You might see some funky stuff on the phone's screen -- just ignore it.
 
