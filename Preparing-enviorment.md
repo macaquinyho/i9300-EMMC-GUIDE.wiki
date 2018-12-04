@@ -17,3 +17,11 @@ Follow this instructions when you have the stuff listed above:
 Then [download](https://mega.nz/#!L0Z1EAII!Q-xYAevmKMALgI73bZeW44Fzrstbgs7A-1_5QwCf9XM) a good EMMC firmware (also refeered as 0xf7)(bad is 0xf1).
 
 You should also download the [SBOOT Bootloader version XXELLA Firmware](https://mega.nz/#!rl5QQQSY!w26-LZrzB0wSkQrDGbSYHiF36ynOF2FQCftfxjW4C_Q)
+
+Please follow the acording guide for your type of brick:
+
+[Type 1 Brick procedure](Type-1-Brick)
+
+[Type 2 Brick procedure](Type-2-Brick)
+
+[Type 3 Brick procedure](Type-3-Brick)
