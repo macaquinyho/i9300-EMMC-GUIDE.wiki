@@ -11,3 +11,5 @@ _This project is experimental in its nature and I take absolutely no responsibli
 **IT'S BETTER IF YOU RUN EVERYTHING ON A TERMINAL USING `SUDO SU`**
 
 This guide is made by me, but all the work is from oranav, a big shout out to him
+
+Contact adress: ggmaget@gmail.com
