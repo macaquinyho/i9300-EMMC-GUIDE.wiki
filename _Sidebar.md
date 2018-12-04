@@ -1,3 +1,5 @@
+# [Recommendations](https://github.com/theandroid02/i9300-EMMC-GUIDE/wiki)
+
 # Getting started
 
 [Determining your type of brick](Determining-your-type-of-brick)
