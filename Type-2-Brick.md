@@ -17,7 +17,6 @@ Now we have to enter download mode:
 2. Connect the usb cable.
 
 3. Run the following command in order to low-level format the eMMC and install the new firmware: 
-`sudo su `
 
 `exploit/sboot_exploit.py --shellcode shellcode/write_fw.bin -e 0xf7bugfree.bin` 
 
