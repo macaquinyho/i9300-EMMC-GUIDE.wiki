@@ -1,6 +1,6 @@
 First of all you need to have: 
 
-* a micro sd card if you have a type 1 or 3 brick (minimum 1GB) 
+* a micro sd card if you have a **type 1 or 3** brick (minimum 1GB) 
 
 * a linux-based distro - debian based recommended like Ubuntu 18.04 (a VM works also)
 
