@@ -1,1 +1,0 @@
-Determine your type of brick:
