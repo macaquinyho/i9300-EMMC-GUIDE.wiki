@@ -1,14 +1,8 @@
-# Overview
-[Type 1](Brick-type-1)
+# Determining your type of brick
 
-[Browser benefits](Browser-benefits)
-
-[Features](Features)
+[Determining your type of brick](Determining-your-type-of-brick)
 
 # Test Design
-[Interfaces](Interfaces)
 
-[XML specification](XML-specification)
 
-[Test_create tool](Test_create-tool)
 
