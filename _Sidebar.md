@@ -6,5 +6,7 @@
 
 [Preparing enviorment](Preparing-enviorment)
 
+[Type 1 Brick](Type-1-Brick)
+
 
 
