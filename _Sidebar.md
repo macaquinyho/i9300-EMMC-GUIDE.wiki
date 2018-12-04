@@ -1,8 +1,8 @@
-# Determining your type of brick
+# Getting started
 
 [Determining your type of brick](Determining-your-type-of-brick)
 
-# Test Design
+# Procedure 
 
 
 
