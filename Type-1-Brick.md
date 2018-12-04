@@ -19,6 +19,5 @@ Now we have to enter download mode:
 3. Run the following command in order to low-level format the eMMC and install the new firmware: `exploit/sboot_exploit.py --shellcode shellcode/write_fw.bin -e 0xf7.bin`
 
 4. Boot again into download mode.
-Resize the boot partition: `exploit/sboot_exploit.py --shellcode shellcode/change_boot_partition_size.bin`
 
-5. 
+5. Resize the boot partition: `exploit/sboot_exploit.py --shellcode shellcode/change_boot_partition_size.bin`
