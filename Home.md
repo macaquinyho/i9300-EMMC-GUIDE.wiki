@@ -8,5 +8,5 @@ This will guide you on how to revive a bricked EMMC Galaxy S3 (for now only i930
 
 _This project is experimental in its nature and I take absolutely no responsiblity for anything that might happen to your device._
 
-**IT'S BETTER IF YOU RUN EVERYTHING ON A TERMINAL USING SUDO SU**
+**IT'S BETTER IF YOU RUN EVERYTHING ON A TERMINAL USING `SUDO SU`**
 
