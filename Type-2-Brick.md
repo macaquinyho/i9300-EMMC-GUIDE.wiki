@@ -22,7 +22,7 @@ Now we have to enter download mode:
 
 **If above fails then used brick type 3**
 
-4. Boot again to download mode and connect the usb cable and **insert the SD CARD**. You might see some funky stuff on the phone's screen -- just ignore it.
+4. **Insert the SD CARD** and boot again to download mode and connect the usb cable. You might see some funky stuff on the phone's screen -- just ignore it.
 
 5. Resize the boot partition: `exploit/sboot_exploit.py --shellcode shellcode/change_boot_partition_size.bin`
 
