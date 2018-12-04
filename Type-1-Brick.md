@@ -16,4 +16,4 @@ Now we have to enter download mode:
 
 2. : Press power+volume down+home buttons for approx. 2-3 seconds, release all of them and press the volume up button once.
 
-3. : WIP 
+3. : 
