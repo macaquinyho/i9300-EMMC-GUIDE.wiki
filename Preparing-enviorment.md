@@ -18,6 +18,8 @@ Then [download](https://mega.nz/#!L0Z1EAII!Q-xYAevmKMALgI73bZeW44Fzrstbgs7A-1_5Q
 
 You should also download the [SBOOT Bootloader version XXELLA Firmware](https://mega.nz/#!rl5QQQSY!w26-LZrzB0wSkQrDGbSYHiF36ynOF2FQCftfxjW4C_Q) (extract the sboot.bin file from the .tar and put it inside `i9300_emmc_toolbox-master/sdcard`)
 
+Get also this [sd recovery image](https://mega.nz/#!LkoHkAhY!EgndxyL-tDE50RWx9Sx4io5Lu-oe7rXimk0Dt9Q_7xA)
+
 Please follow the according guide for your type of brick:
 
 [Type 1 Brick procedure](Type-1-Brick)
