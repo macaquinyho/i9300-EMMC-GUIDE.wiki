@@ -12,5 +12,8 @@
 
 [Type 3 Brick procedure](Type-3-Brick)
 
+# [Troubleshooting](Troubleshooting)
+
+
 
 
