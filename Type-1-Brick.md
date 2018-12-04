@@ -16,4 +16,4 @@ Now we have to enter download mode:
 
 2. Press power+volume down+home buttons for approx. 2-3 seconds, release all of them and press the volume up button once.
 
-3. 
+3. Run the following command in order to low-level format the eMMC and install the new firmware: exploit/sboot_exploit.py --shellcode shellcode/write_fw.bin -e 0xf7.bin
