@@ -8,5 +8,9 @@
 
 [Type 1 Brick procedure](Type-1-Brick)
 
+[Type 2 Brick procedure](Type-2-Brick)
+
+[Type 3 Brick procedure](Type-3-Brick)
+
 
 
