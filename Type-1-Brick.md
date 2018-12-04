@@ -21,3 +21,9 @@ Now we have to enter download mode:
 4. Boot again into download mode and connect the usb cable.
 
 5. Resize the boot partition: `exploit/sboot_exploit.py --shellcode shellcode/change_boot_partition_size.bin`
+
+6. Creating the recovery sd card
+1) Insert SD card (Everything from it will be wiped!)
+2) Bootup some linux machine (it can be rooted android phone aswell as its also linux machine  )
+3) Unpack archive
+4) Perform dd if=GT_I9300_unbrick_sdcard_head.bin of=/dev/<path to SD card device (mountpoint on gparted)>
