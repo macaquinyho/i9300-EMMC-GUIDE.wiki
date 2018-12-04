@@ -16,7 +16,7 @@ Follow this instructions when you have the stuff listed above:
 
 Then [download](https://mega.nz/#!L0Z1EAII!Q-xYAevmKMALgI73bZeW44Fzrstbgs7A-1_5QwCf9XM) a good EMMC firmware (also refeered as 0xf7)(bad is 0xf1).
 
-You should also download the [SBOOT Bootloader version XXELLA Firmware](https://mega.nz/#!rl5QQQSY!w26-LZrzB0wSkQrDGbSYHiF36ynOF2FQCftfxjW4C_Q) (extract the sboot.bin file from the .tar and put it inside `/i9300_emmc_toolbox-master/sdcard`)
+You should also download the [SBOOT Bootloader version XXELLA Firmware](https://mega.nz/#!rl5QQQSY!w26-LZrzB0wSkQrDGbSYHiF36ynOF2FQCftfxjW4C_Q) (extract the sboot.bin file from the .tar and put it inside `i9300_emmc_toolbox-master/sdcard`)
 
 Please follow the acording guide for your type of brick:
 
