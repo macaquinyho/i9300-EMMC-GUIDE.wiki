@@ -27,4 +27,4 @@ Now we have to enter download mode:
 > 1) Insert SD card (Everything from it will be wiped!)
 > 2) Perform on the directory of this file: _GT_I9300_unbrick_sdcard_head.bin_ `dd if=GT_I9300_unbrick_sdcard_head.bin of=/dev/path to SD card device (mountpoint on gparted)`
 
-eMMC is functional! You can use Odin to flash a new ROM to your device (you also need to repartition, i.e. flash a new PIT). Afterwards, flash TWRP and format these partitions to ext4 (/cache, /data, /preload, /sdcard, /efs). Then flash some firmware and your phone is good to go (except for EFS which is missing now).
+eMMC is functional! You can use Odin to flash the ROM from the .tar.md5 that you downloaded to your device (you also need to repartition, i.e. flash a new PIT). Afterwards, flash TWRP and format these partitions to ext4 (/cache, /data, /preload, /sdcard, /efs). Then flash some firmware and your phone is good to go (except for EFS which is missing now).
