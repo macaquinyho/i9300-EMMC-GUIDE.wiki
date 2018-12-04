@@ -13,3 +13,5 @@ Follow this instructions when you have the stuff listed above:
 * Download this repo as zip and extract it to your home folder.
 
 * Run this command inside it: `make -C shellcode`
+
+Then download a good emmc firmware (also refeered as 0xf7)(bad is 0xf1)
