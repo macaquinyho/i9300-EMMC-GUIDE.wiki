@@ -8,7 +8,7 @@ Follow this instructions when you have the stuff listed above:
 
 * Install these packages :
 
-  `sudo apt install python3 python3-libusb1 libusb-1.0-0 gcc-arm-none-eabi binutils-arm-none-eabi build-essential`
+ `sudo apt install python3 python3-libusb1 libusb-1.0-0 gcc-arm-none-eabi binutils-arm-none-eabi build-essential`
 
 * Download this repo as zip and extract it to your home folder.
 
