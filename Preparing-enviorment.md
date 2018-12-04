@@ -14,4 +14,4 @@ Follow this instructions when you have the stuff listed above:
 
 * Run this command inside it: `make -C shellcode`
 
-Then download a good emmc firmware (also refeered as 0xf7)(bad is 0xf1)
+Then download a good EMMC firmware (also refeered as 0xf7)(bad is 0xf1)
