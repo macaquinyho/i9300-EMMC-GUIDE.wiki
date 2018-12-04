@@ -6,4 +6,4 @@ First of all you need to have a linux-based distro - debian based recommended li
 * Then download this repo as zip and extract it to your home folder.
 
 * Then run this command inside it: 
-make -C shellcode
+`make -C shellcode`
