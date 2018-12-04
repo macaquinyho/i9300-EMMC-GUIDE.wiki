@@ -6,7 +6,7 @@
 
 # Procedure 
 
-[Preparing environment](Preparing-enviorment)
+[Preparing environment](Preparing-environment)
 
 [Type 1 Brick procedure](Type-1-Brick)
 
