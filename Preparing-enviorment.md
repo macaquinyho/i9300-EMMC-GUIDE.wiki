@@ -2,7 +2,7 @@ First of all you need to have:
 
 * a micro sd card (minimum 1GB) 
 
-* a linux-based distro - debian based recommended like Ubuntu 18.04 (a VM works also)
+* a linux-based distro - debian based recommended like Ubuntu 18.04 (a VM works also if you passthrough the usb device)
 
 Follow this instructions when you have the stuff listed above:
 
