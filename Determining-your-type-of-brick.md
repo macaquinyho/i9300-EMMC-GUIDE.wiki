@@ -5,4 +5,4 @@
 
 3. Your phone boots up but hangs at the samsung logo and has an incompatible bootloader version with the tool
 
-First of all, plase follow [Preparing enviorment](https://github.com/theandroid02/i9300_emmc_toolbox/wiki/Preparing-enviorment)
+First of all, please follow [Preparing enviorment](https://github.com/theandroid02/i9300_emmc_toolbox/wiki/Preparing-enviorment)
