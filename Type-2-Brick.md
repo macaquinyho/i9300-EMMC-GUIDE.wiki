@@ -22,7 +22,7 @@ Now we have to enter download mode:
 
 **If above fails then your phone's bootloader SBOOT is incompatible with this tool. That was what I experienced , and I eventually found a workaround (Go to type 3)**
 
-4. **Insert the SD CARD** and boot again to download mode and connect the usb cable. You might see some funky stuff on the phone's screen -- just ignore it.
+4. **Insert the SD CARD** and boot again to download mode (insert the battery, press power+volume down+home buttons for approx. 2-3 seconds, release all of them and press the volume up button once) and connect the usb cable. You might see some funky stuff on the phone's screen -- just ignore it.
 
 5. Resize the boot partition: `exploit/sboot_exploit.py --shellcode shellcode/change_boot_partition_size.bin`
 
